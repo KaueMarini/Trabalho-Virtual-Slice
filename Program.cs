@@ -12,7 +12,7 @@ using AprendizadoVerticalSlice.Funcionalidades.Produtos.ExcluirProduto;
 // Importações para os Handlers de Categorias
 using AprendizadoVerticalSlice.Funcionalidades.Categorias.ObterTodasCategorias;
 using AprendizadoVerticalSlice.Funcionalidades.Categorias.CriarCategoria;
-
+using AprendizadoVerticalSlice.Funcionalidades.Categorias.ObterCategoriaPorId;
 var builder = WebApplication.CreateBuilder(args);
 
 // Configuração do Swagger/OpenAPI
@@ -69,5 +69,5 @@ app.MapExcluirProduto();
 // Mapeamento dos endpoints de Categorias
 app.MapObterTodasCategorias();
 app.MapCriarCategoria();
-
+app.MapObterCategoriaPorId();
 app.Run();
